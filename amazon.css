@@ -6,7 +6,7 @@
 }
 
 .navbar {
-    background-color: black;
+    background-color: #172B46;
     height: 60px;
     color: white;
     display: flex;
@@ -16,12 +16,15 @@
 
 
 .logo {
-    background-image: url("./amazonimages/amaz-logo.png");
-    height: 50px;
-    width: 140px;
-    background-size: cover;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 0.5px;
 }
 
+.logo span {
+    color: #48D6C5;
+}
 .border {
     border: 1px solid transparent;
 }
@@ -77,11 +80,11 @@
     width: 45px;
     align-items: center;
     justify-content: center;
-    background-color: orange;
+    background-color: #48D6C5;
     font-size: 1.2rem;
     border-top-right-radius: 3px;
     border-bottom-right-radius: 3px;
-    color: darkblue;
+    color: #172B46;
 }
 
 /* box */
@@ -129,7 +132,7 @@
 .panel{
     color: white;
     height: 40px;
-    background-color: #222f3d;
+    background-color: #24415F;
     display: flex;
     align-items: center;
     
