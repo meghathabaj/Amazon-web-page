@@ -58,7 +58,7 @@
     height: 40px;
 }
 .navsearch:hover{
-    border: 2px solid orange;
+    border: 2px solid #48D6C5;
 }
 
 .select {
@@ -199,7 +199,7 @@
 .boxes{
     display: flex;
     justify-content: space-evenly;
-    background-color: rgba(255, 166, 0, 0.186);
+    background-color: #E8F8F5;
 
 }
 .box{
@@ -223,7 +223,7 @@
     margin-bottom: 1rem;
 }
 .boxes p{
-    color: #007185;
+    color: #167D75;
 }
 .bgimage2{
     background-image: url("amazonimages/box2.jpg");
@@ -324,7 +324,7 @@
     margin-top: 30px;
 }
 .footer-panel1{
-    background-color: #37475A;
+    background-color: #172B46;
     height: 30px;
     color: white;
     display: flex;
