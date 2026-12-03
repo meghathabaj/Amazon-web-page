@@ -364,11 +364,14 @@ p{
     align-items: center;
 
 }
-.footer-logo{
-    background-image: url("amazonimages/amaz-logo.png");
-    background-size: cover;
-    height: 50px;
-    width: 140px;
+.footer-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.footer-logo span {
+    color: #48D6C5;
 }
 /* .f-icon{
      font-size: 20px;
